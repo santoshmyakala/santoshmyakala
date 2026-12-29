@@ -22,9 +22,9 @@
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=3">
-  <img alt="15+ years in IT; 12 years DevOps and cloud; 18 tested project repos; 13 Terraform stacks tested; 391 automated tests in CI; 100% of images signed with SBOM" src="./assets/impact-dark.svg?v=3" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=4">
+  <img alt="15+ years in IT; 12 years DevOps and cloud; 19 tested project repos; 13 Terraform stacks tested; 396 automated tests in CI; 100% of images signed with SBOM" src="./assets/impact-dark.svg?v=4" width="100%">
 </picture>
 
 </div>
@@ -257,6 +257,18 @@ A **self-hosted LLM platform provisioned end to end with Ansible**:
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [agent-observability-stack](https://github.com/santoshmyakala/agent-observability-stack)
+**One AI agent, instrumented once, traced in five open-source LLM observability tools at the same time**: a Spring Boot tool-calling agent emits OpenTelemetry **GenAI semantic-convention** spans (agent, LLM and tool steps with tokens, inputs and outputs); an **OpenTelemetry Collector** fans every trace out to **Langfuse, Opik, MLflow Tracing, Laminar and Jaeger**, and a Python twin shows the same trace shape with **OpenLLMetry** auto-instrumentation. Side-by-side comparison of what each tool shows.
+
+`Java 21` `Spring Boot` `OpenTelemetry` `OTel Collector` `Langfuse` `Opik` `OpenLLMetry` `MLflow` `Laminar` `Jaeger` `Ollama`
+
+<sub>Same <code>traceId</code> in all five backends · adding a backend is a collector change, not a code change · CI: Maven tests, <code>otelcol validate</code>, compose validation, image builds</sub>
+
+</td>
+</tr>
 </table>
 
 #### 📈 MLOps & machine learning
@@ -317,6 +329,7 @@ Proof, not claims — every featured repository is tested on every push:
 | [devsecops-reference-architectures](https://github.com/santoshmyakala/devsecops-reference-architectures) | [![ci](https://github.com/santoshmyakala/devsecops-reference-architectures/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/devsecops-reference-architectures/actions/workflows/ci.yml) |
 | [ai-infrastructure-hpc-gpu](https://github.com/santoshmyakala/ai-infrastructure-hpc-gpu) | [![ci](https://github.com/santoshmyakala/ai-infrastructure-hpc-gpu/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/ai-infrastructure-hpc-gpu/actions/workflows/ci.yml) |
 | [agentic-genai-platform](https://github.com/santoshmyakala/agentic-genai-platform) | [![ci](https://github.com/santoshmyakala/agentic-genai-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/agentic-genai-platform/actions/workflows/ci.yml) |
+| [agent-observability-stack](https://github.com/santoshmyakala/agent-observability-stack) | [![ci](https://github.com/santoshmyakala/agent-observability-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/agent-observability-stack/actions/workflows/ci.yml) |
 | [wine-quality-mlops](https://github.com/santoshmyakala/wine-quality-mlops) | [![ci](https://github.com/santoshmyakala/wine-quality-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/wine-quality-mlops/actions/workflows/ci.yml) |
 | [aws-three-tier-platform](https://github.com/santoshmyakala/aws-three-tier-platform) | [![terraform](https://github.com/santoshmyakala/aws-three-tier-platform/actions/workflows/terraform.yml/badge.svg)](https://github.com/santoshmyakala/aws-three-tier-platform/actions/workflows/terraform.yml) |
 | [ansible-elk-stack](https://github.com/santoshmyakala/ansible-elk-stack) | [![ci](https://github.com/santoshmyakala/ansible-elk-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/ansible-elk-stack/actions/workflows/ci.yml) |
@@ -369,8 +382,8 @@ Proof, not claims — every featured repository is tested on every push:
 <tr>
 <td><b>Observability & reliability</b></td>
 <td>SRE practices · Datadog · OpenTelemetry · Prometheus · Grafana · Loki · ELK stack · Power BI CI reporting · Monitoring & alerting</td>
-<td>Elastic Stack 9 · Prometheus metrics in services · DCGM GPU alerts</td>
-<td>LLM observability</td>
+<td>Elastic Stack 9 · Prometheus metrics in services · DCGM GPU alerts · LLM agent tracing with OpenTelemetry GenAI conventions (Langfuse, Opik, MLflow, Laminar, OpenLLMetry)</td>
+<td>LLM evaluation at scale</td>
 </tr>
 <tr>
 <td><b>Security</b></td>
@@ -394,7 +407,7 @@ Proof, not claims — every featured repository is tested on every push:
 <td><b>MLOps & AI infrastructure</b></td>
 <td>AI-assisted CI log / failure triage (AIOps)</td>
 <td>MLflow · DVC · FastAPI model serving · Helm · PyTorch DDP · NVIDIA GPU Operator · Slurm · Kueue · Claude API agents (tool use, RAG, evals)</td>
-<td>Model / drift monitoring · LLM observability</td>
+<td>Model / drift monitoring</td>
 </tr>
 </table>
 
