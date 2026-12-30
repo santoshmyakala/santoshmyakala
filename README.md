@@ -22,9 +22,9 @@
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=4">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=4">
-  <img alt="15+ years in IT; 12 years DevOps and cloud; 19 tested project repos; 13 Terraform stacks tested; 396 automated tests in CI; 100% of images signed with SBOM" src="./assets/impact-dark.svg?v=4" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=5">
+  <img alt="15+ years in IT; 12 years DevOps and cloud; 20 tested project repos; 13 Terraform stacks tested; 424 automated tests in CI; 100% of images signed with SBOM" src="./assets/impact-dark.svg?v=5" width="100%">
 </picture>
 
 </div>
@@ -269,6 +269,18 @@ A **self-hosted LLM platform provisioned end to end with Ansible**:
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [rag-patterns-lab](https://github.com/santoshmyakala/rag-patterns-lab)
+**Ten RAG architectures in one monorepo, on the same corpus, core library and evaluation**: Naive, Advanced, Hybrid, HyDE, Corrective, Self-RAG, Adaptive, Graph, Agentic and Multimodal RAG, each in its own folder with its pipeline, architecture diagram and tests. A shared evaluation scores accuracy, source recall, abstain behaviour and LLM calls per question, so the trade-offs are measured, not claimed.
+
+`Python` `RAG` `BM25` `Vector search` `Knowledge graph` `Tool calling` `Vision` `OpenTelemetry` `Ollama`
+
+<sub>Only Graph and Agentic RAG solve the multi-hop questions · only Multimodal reads the charts · Corrective and Self-RAG abstain instead of guessing · runs offline in CI with no API key</sub>
+
+</td>
+</tr>
 </table>
 
 #### 📈 MLOps & machine learning
@@ -330,6 +342,7 @@ Proof, not claims — every featured repository is tested on every push:
 | [ai-infrastructure-hpc-gpu](https://github.com/santoshmyakala/ai-infrastructure-hpc-gpu) | [![ci](https://github.com/santoshmyakala/ai-infrastructure-hpc-gpu/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/ai-infrastructure-hpc-gpu/actions/workflows/ci.yml) |
 | [agentic-genai-platform](https://github.com/santoshmyakala/agentic-genai-platform) | [![ci](https://github.com/santoshmyakala/agentic-genai-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/agentic-genai-platform/actions/workflows/ci.yml) |
 | [agent-observability-stack](https://github.com/santoshmyakala/agent-observability-stack) | [![ci](https://github.com/santoshmyakala/agent-observability-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/agent-observability-stack/actions/workflows/ci.yml) |
+| [rag-patterns-lab](https://github.com/santoshmyakala/rag-patterns-lab) | [![ci](https://github.com/santoshmyakala/rag-patterns-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/rag-patterns-lab/actions/workflows/ci.yml) |
 | [wine-quality-mlops](https://github.com/santoshmyakala/wine-quality-mlops) | [![ci](https://github.com/santoshmyakala/wine-quality-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/wine-quality-mlops/actions/workflows/ci.yml) |
 | [aws-three-tier-platform](https://github.com/santoshmyakala/aws-three-tier-platform) | [![terraform](https://github.com/santoshmyakala/aws-three-tier-platform/actions/workflows/terraform.yml/badge.svg)](https://github.com/santoshmyakala/aws-three-tier-platform/actions/workflows/terraform.yml) |
 | [ansible-elk-stack](https://github.com/santoshmyakala/ansible-elk-stack) | [![ci](https://github.com/santoshmyakala/ansible-elk-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/santoshmyakala/ansible-elk-stack/actions/workflows/ci.yml) |
@@ -406,7 +419,7 @@ Proof, not claims — every featured repository is tested on every push:
 <tr>
 <td><b>MLOps & AI infrastructure</b></td>
 <td>AI-assisted CI log / failure triage (AIOps)</td>
-<td>MLflow · DVC · FastAPI model serving · Helm · PyTorch DDP · NVIDIA GPU Operator · Slurm · Kueue · Claude API agents (tool use, RAG, evals)</td>
+<td>MLflow · DVC · FastAPI model serving · Helm · PyTorch DDP · NVIDIA GPU Operator · Slurm · Kueue · Claude API agents (tool use, RAG, evals) · RAG architectures: hybrid, corrective, self-RAG, adaptive, graph, agentic, multimodal</td>
 <td>Model / drift monitoring</td>
 </tr>
 </table>
